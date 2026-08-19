@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Ibrahim 👋
 
-<!--
-**IbrahimKhan97909/IbrahimKhan97909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Dublin City University.
 
-Here are some ideas to get you started:
+Interested in:
+• Software Engineering
+• AI & LLM Applications
+• Full-Stack Development
+• Human-Centred Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working on:
+🚀 Mashvo - AI Website Advisor
+🏥 EUDI Wallet Prototype
+💻 LeetCode (Python)
+
+Tech Stack
+Python • JavaScript • React • Tailwind CSS • HTML • CSS • SQL • Git
+
+Recent Projects
+→ Mashvo
+→ EUDI Wallet
+→ Study Environment Monitor
+→ Digital Bucks
+
+Currently Learning
+AI Engineering
+
+Contact
+LinkedIn
+Portfolio
+Email
